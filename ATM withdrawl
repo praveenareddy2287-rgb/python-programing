@@ -1,0 +1,12 @@
+withdrawalamount = int(input("Enter your withdrawl amount"))
+balance = int(input("enter your amount"))
+if withdrawalamount>balance:
+ print("Insufficent amount")
+else:
+ print("transaction amount")
+if withdrawalamount%100!=0:
+    print("multiples of 100")
+else:
+    print("transaction succesful", balance-withdrawalamount)
+
+

@@ -1,0 +1,7 @@
+units = int(input("enter no of units"))
+if units<=100:
+    print(units*5)
+if units<=200:
+    print(units*7)
+if units>200:
+    print(units*10)

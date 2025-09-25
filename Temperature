@@ -1,0 +1,7 @@
+temp = int(input("enter your temperature"))
+if temp<20:
+    print("cold")
+if temp>35:
+    print("hot")
+else:
+    print("warm")
